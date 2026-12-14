@@ -40,6 +40,9 @@
     transform: rotateX(7.5deg);
 }
 
+
+
+
 .mansion-nose-roof-trim,
 .mansion-nose-roof {
     position: absolute;
@@ -183,26 +186,26 @@
 .awning-container {
     position: absolute;
     /* border: 2px solid red; */
-    height: 15%;
+    height: 20vmin;
     width: 130%;
-    bottom: 15vmin;
+    bottom: 0vmin;
     transform-style: preserve-3d;
 }
 
 .front-awning-container {
-    transform: translateZ(1.5vmin)translateX(-2.5vmin);
+    width: 150%;
+    transform: translateZ(2.5vmin)translateX(-25%);
 }
 
 .left-awning-container {
-    transform: translateZ(2vmin);
+    transform: translateZ(3.5vmin);
 }
 
 .awning {
     position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
-    bottom: 15vmin;
+    height: 35%;
+    top: 0;
     clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
 }
 
@@ -282,8 +285,46 @@
 
 .door {
     position: absolute;
-    height: 10.5vmin;
+    height: 12.5vmin;
     width: 6.5vmin;
     background: radial-gradient(rgb(85, 50, 13), black);
     bottom: 0;
+}
+
+
+
+@media screen and (max-width:650px) {
+    .mansion-nose-roof-container {
+        height: 25%;
+    }
+
+    .mansion-nose-house-window-section {
+        height: 12vmin;
+        width: 90%;
+        left: 5%;
+    }
+
+    .left-nose-roof-container {
+        transform: rotateX(5deg);
+    }
+
+    .front-nose-roof-container {
+        transform: rotateX(5deg);
+    }
+
+    .awning-container {
+        height: 30vmin;
+    }
+
+
+    .front-awning-container {
+        transform: translateZ(3vmin)translateX(-28.5%);
+    }
+
+
+    .porch-beam {
+        width: 1.5vmin;
+        height: 40%;
+        background: linear-gradient(rgb(81, 43, 11), black);
+    }
 }

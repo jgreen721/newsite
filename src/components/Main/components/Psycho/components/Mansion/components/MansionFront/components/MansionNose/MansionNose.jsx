@@ -150,7 +150,7 @@ const MansionNose = () => {
                         <Panels count={50} />
                     </div>
 
-                    <div className="awning-container left-awning-container">
+                    <div className="awning-container right-awning-container">
                         <div className="awning left-awning">
                             <Shingles count={100} />
                         </div>
