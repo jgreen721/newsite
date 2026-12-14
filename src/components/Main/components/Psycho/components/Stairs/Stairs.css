@@ -1,0 +1,25 @@
+.stairs {
+    position: absolute;
+    height: calc(100% - 5vmin);
+    width: 25vmin;
+    min-width: 145px;
+    /* border: 5px solid orange; */
+    z-index: 10;
+    right: 20vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    bottom: 0;
+}
+
+.stair {
+    width: 65%;
+    flex-grow: 1;
+    background: linear-gradient(rgb(85, 75, 75), rgb(35, 35, 45));
+    background: var(--stair-color);
+    border-radius: .25rem .25rem 0 0;
+    transform: translateX(var(--offset-x));
+    box-shadow: 2px 2px 5px rgba(20, 20, 20, .65), 5px 10px 15px rgba(10, 10, 10, .5);
+    /* border: 2px solid black; */
+}

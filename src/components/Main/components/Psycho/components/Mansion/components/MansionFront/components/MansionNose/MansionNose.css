@@ -1,0 +1,289 @@
+.mansion-nose-container {
+    position: absolute;
+    /* border: 2px solid red; */
+    height: 110%;
+    width: 15vmin;
+    transform: translateX(-3.5vmin) translateZ(20vmin);
+    transform-style: preserve-3d;
+    bottom: 0;
+}
+
+
+.mansion-nose-side-section {
+    position: absolute;
+    /* border: 2px solid orange; */
+    inset: 0;
+    transform-style: preserve-3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.mansion-nose-roof-container {
+    height: 30%;
+    width: 100%;
+    /* border: 2px solid blue; */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+    transform-origin: bottom;
+}
+
+.left-nose-roof-container {
+    transform: rotateX(7.5deg);
+}
+
+.front-nose-roof-container {
+    transform: rotateX(7.5deg);
+}
+
+.mansion-nose-roof-trim,
+.mansion-nose-roof {
+    position: absolute;
+    clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
+}
+
+.mansion-nose-roof-trim {
+    background: linear-gradient(rgb(158, 146, 78), rgb(145, 134, 68));
+    position: absolute;
+    inset: 0;
+}
+
+.mansion-nose-roof {
+    height: calc(100% - 10px);
+    width: calc(100% - 10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nose-roof-window-container {
+    position: absolute;
+    width: 6.5vmin;
+    aspect-ratio: 1/1;
+    z-index: 10;
+    transform: translateY(1.5vmin);
+    box-shadow: 0px 5px 0px rgb(124, 118, 34), 0px -2px 0px rgb(115, 123, 55);
+    border-radius: 50%;
+
+}
+
+.nose-roof-window-top {
+    position: absolute;
+    inset: 0;
+    border: 2vmin solid transparent;
+    border-top: 1vmin solid rgb(139, 132, 62);
+    border-left: 1vmin solid rgb(139, 132, 62);
+    border-radius: 50%;
+    transform: rotate(45deg);
+    z-index: 50;
+}
+
+.nose-roof-window {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(white, rgb(164, 153, 153));
+    box-shadow: 10px 10px 20px rgb(47, 45, 45) inset, -10px 10px 20px rgb(50, 38, 38) inset;
+    border: 1vmin solid rgb(56, 53, 37);
+}
+
+.mansion-nose-upper-trim {
+    height: 7.5%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1vmin;
+    background: linear-gradient(rgb(135, 135, 95), rgb(67, 67, 43));
+    box-shadow: 0px 10px 20px black inset;
+
+}
+
+.trim-posts-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 1vmin;
+    /* border: 2px solid orange; */
+}
+
+.trim-post {
+    width: 1vmin;
+    height: 100%;
+    background: linear-gradient(rgb(20, 10, 30), rgb(91, 74, 38));
+    box-shadow: 0px 2px 3px black;
+}
+
+.mansion-nose-house-side {
+    flex-grow: 1;
+    width: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    /* border: 2px solid red; */
+}
+
+.mansion-nose-house-window-section {
+    /* border: 2px solid red; */
+    width: 65%;
+    left: 17.5%;
+    height: 8.5vmin;
+    position: absolute;
+    z-index: 5;
+    bottom: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.mansion-nose-window {
+    border-radius: 50% 50% 0 0;
+    background: linear-gradient(rgb(126, 115, 115), white);
+    border: 2px solid rgb(78, 46, 12);
+    border-bottom: 5px solid rgb(55, 40, 5);
+}
+
+.left-nose-window,
+.right-nose-window {
+    flex: 1;
+    height: 75%;
+    /* border: 2px solid pink; */
+}
+
+.center-nose-window {
+    flex: 2;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    /* border: 2px solid orange; */
+}
+
+.center-window-curtain {
+    position: absolute;
+    width: 45%;
+    height: 120%;
+    background: rgb(68, 63, 38);
+}
+
+.center-window-curtain-left {
+    left: -10.5%;
+    transform: rotate(-1.5deg);
+}
+
+.center-window-curtain-right {
+    right: -17.5%;
+    transform: rotate(-5deg);
+}
+
+.awning-container {
+    position: absolute;
+    /* border: 2px solid red; */
+    height: 15%;
+    width: 130%;
+    bottom: 15vmin;
+    transform-style: preserve-3d;
+}
+
+.front-awning-container {
+    transform: translateZ(1.5vmin)translateX(-2.5vmin);
+}
+
+.left-awning-container {
+    transform: translateZ(2vmin);
+}
+
+.awning {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    bottom: 15vmin;
+    clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
+}
+
+.front-awning {
+    transform: rotateX(35deg);
+}
+
+.left-awning {
+    transform: rotateX(35deg);
+}
+
+.mansion-nose-side-panel {
+    position: relative;
+    inset: 0;
+    height: 100%;
+}
+
+
+.mansion-nose-front-porch {
+    position: absolute;
+    width: 100%;
+    height: 15vmin;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.porch-beams {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    width: 130%;
+    height: 50%;
+    left: -15%;
+    bottom: 0;
+    /* border: 2px solid red; */
+    transform: translateZ(2vmin);
+}
+
+.porch-beam {
+    width: 1.5vmin;
+    height: 100%;
+    background: linear-gradient(rgb(81, 43, 11), black);
+}
+
+.porch-spindles {
+    position: absolute;
+    width: 100%;
+    height: 50%;
+    /* border: 2px solid yellow; */
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    border-top: 5px solid rgb(81, 43, 11);
+    border-bottom: 5px solid rgb(51, 23, 6);
+}
+
+.spindle {
+    height: 100%;
+    flex: 1;
+    background: linear-gradient(rgb(81, 43, 11), black);
+}
+
+.left-nose-side-section {
+    transform-origin: right;
+    transform: translateX(-100%)rotateY(-90deg);
+}
+
+.right-nose-side-section {
+    transform-origin: left;
+    transform: translateX(100%)rotateY(90deg);
+}
+
+.door {
+    position: absolute;
+    height: 10.5vmin;
+    width: 6.5vmin;
+    background: radial-gradient(rgb(85, 50, 13), black);
+    bottom: 0;
+}

@@ -1,0 +1,23 @@
+.mansion-container {
+    /* border: 2px solid blue; */
+    height: 45vmin;
+    min-height: 300px;
+    width: 50vmin;
+    min-width: 225px;
+    position: absolute;
+    bottom: 0;
+    right: 13.5vmin;
+    transform-style: preserve-3d;
+    transform: translateY(4.5vmin)rotateY(25deg);
+    z-index: 5;
+    perspective: 2000px;
+}
+
+
+.mansion {
+    position: absolute;
+    inset: 0;
+    /* perspective: 500px; */
+    transform-style: preserve-3d;
+    /* transform: rotateY(45deg); */
+}

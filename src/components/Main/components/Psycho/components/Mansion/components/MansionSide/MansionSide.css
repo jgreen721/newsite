@@ -1,0 +1,137 @@
+.mansion-side {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transform-style: preserve-3d;
+    /* border: 3px solid yellow; */
+}
+
+.mansion-left {
+    transform-origin: right;
+    transform: translateX(-100%)rotateY(-90deg);
+}
+
+/* .mansion-right {
+    transform-origin: left;
+    transform: translateX(100%);
+} */
+
+.mansion-side-roof-container {
+    height: 32.5%;
+    width: 100%;
+    position: relative;
+    inset: 0;
+}
+
+
+
+.mansion-side-roof {
+    position: absolute;
+    inset: 0;
+    /* background: linear-gradient(rgb(25, 25, 25), rgb(45, 45, 45)); */
+    transform-style: preserve-3d;
+    transform-origin: bottom;
+    /* transform-origin: bottom;
+    transform: rotateX(30deg); */
+}
+
+.roof-left {
+    transform: translateZ(-4vmin)translateY(1vmin)rotateX(27.5deg)translateX(-1.5vmin)
+}
+
+
+.mansion-side-house {
+    width: 100%;
+    flex-grow: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.roof-left .mansion-side-roof {
+    clip-path: polygon(10% 0, 90% 0%, 100% 100%, 0% 100%);
+    box-shadow: 125px 40px 25px rgba(25, 25, 25, .85) inset;
+}
+
+
+.mansion-side-trim {
+    width: 100%;
+    height: 3vmin;
+    box-shadow: 0px 5px 20px rgb(20, 20, 20) inset;
+    position: absolute;
+    z-index: 5;
+    top: -1vmin;
+    background: radial-gradient(at 90% 80%, rgba(255, 255, 255, .75), transparent), linear-gradient(rgb(230, 201, 38), rgb(190, 190, 73));
+}
+
+
+.side-windows {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vmin;
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+}
+
+.side-window {
+    height: 10vmin;
+    width: 7.5vmin;
+    min-width: 40px;
+    border-radius: 2rem 2rem 0 0;
+    background: radial-gradient(rgb(10, 10, 10), rgb(35, 35, 45));
+    box-shadow: 0px 5px 10px rgba(255, 255, 255, .25);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid black; */
+}
+
+.side-window-frame {
+    position: absolute;
+    inset: 0;
+    border-radius: 2rem 2rem 0 0;
+    background: linear-gradient(rgb(36, 22, 2), rgb(86, 70, 32));
+}
+
+.side-window-trim {
+    position: absolute;
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    background: black;
+    border-radius: 2rem 2rem 0 0;
+}
+
+.side-window-glass {
+    position: absolute;
+    width: calc(100% - 15px);
+    height: calc(100% - 15px);
+    background: radial-gradient(at 100% 85%, gray, white);
+    border-radius: 2rem 2rem 0 0;
+    box-shadow: 1.5px 5px 10px rgba(20, 20, 20, .85)inset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.side-window-horiz-frame {
+    position: absolute;
+    width: 100%;
+    height: 1vmin;
+    background: linear-gradient(rgb(36, 22, 2), rgb(86, 70, 32));
+}
+
+
+@media screen and (max-width:650px) {
+    .roof-front .mansion-side-roof {
+        clip-path: polygon(12.5% 0, 87.5% 0%, 100% 100%, 0% 100%);
+
+    }
+}

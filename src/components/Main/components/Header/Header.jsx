@@ -8,7 +8,7 @@ const Header = () => {
             {/* <div className="house-cutout"></div>
             <h1>The Main Site</h1>
             <svg></svg> */}
-            <BatesMotel />
+            {/* <BatesMotel /> */}
         </div>
     );
 };

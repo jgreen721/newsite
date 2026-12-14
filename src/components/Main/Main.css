@@ -1,10 +1,12 @@
 .main-container {
     position: relative;
+    /* background: black; */
+    /* border: 4px solid blue; */
 }
 
 
 
-.main-container-animate-intro {
+/* .main-container-animate-intro {
     animation: animate-intro-main-container 1s 1s forwards;
 }
 
@@ -13,11 +15,11 @@
         transform: translateY(0);
         opacity: 1;
     }
-}
+} */
 
 
-.main-container-content {
+/* .main-container-content {
     position: relative;
     background: rgb(10, 10, 10);
 
-}
+} */

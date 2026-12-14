@@ -1,0 +1,62 @@
+.psycho-scene-container {
+    height: 100vh;
+    position: relative;
+    /* border: 3px solid yellow; */
+    background: linear-gradient(rgb(10, 10, 10), rgb(35, 35, 35));
+    overflow: hidden;
+}
+
+.mansion-layer {
+    height: 60vh;
+    min-height: 60%;
+    min-height: 400px;
+    /* border: 2px solid red; */
+    position: relative;
+}
+
+.grass-layer {
+    height: 40vh;
+    min-height: 300px;
+    width: 100%;
+    /* border: 3px solid black; */
+    position: relative;
+}
+
+
+.grass-container-1,
+.grass-container-2,
+.grass-container-3 {
+    position: absolute;
+    inset: 0;
+}
+
+.grass-container-1 {
+    background:
+        radial-gradient(ellipse at 55% 30%, #727b52 0%, transparent 90%),
+        radial-gradient(ellipse at 80% 75%, #97805b 0%, transparent 65%),
+        radial-gradient(ellipse at 90% 85%, rgb(106, 255, 0) 0%, transparent 65%),
+        linear-gradient(180deg, #737b57, #78684b);
+    z-index: 2;
+    clip-path: path("M0 50 C0 50 125 0 250 50 C250 50 400 100 650 50 C650 50 900 -20 1150 50 C1150 50 1300 85 1400 50 V400 H0 Z");
+    box-shadow: 0px 125px 100px rgba(10, 10, 10, .5) inset;
+}
+
+
+.grass-container-2 {
+    z-index: 1;
+    background:
+        radial-gradient(ellipse at 20% 70%, #8a7953 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 30%, #77724d 0%, transparent 60%),
+        linear-gradient(180deg, #898063, #605b42);
+
+    clip-path: path("M0 50 C0 50 125 0 250 50 C250 50 400 100 650 50 C650 50 900 -20 1150 50 C1150 50 1300 85 1400 50 V400 H0 Z");
+    clip-path: path("M0 25 C0 25 150 0 500 25 C500 25 750 65 850 35 C850 35 1050 5 1250 45 C1250 45 1375 100 1500 45 V400 H0 Z")
+}
+
+.grass-container-3 {
+    background:
+        radial-gradient(ellipse at 15% 70%, #657d54 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 30%, #4f452c 0%, transparent 60%),
+        linear-gradient(160deg, #626e4d, #554b38);
+    clip-path: path("M0 10 C0 10 300 -20 600 20 C600 20 650 25 700 20 C700 20 900 -20 1100 20 C1120 20 1250 45 1400 20 V400 H0 Z")
+}

@@ -1,4 +1,5 @@
 export { default as Navbar } from "./Navbar/Navbar"
 export { default as Header } from "./Header/Header"
+export { default as Psycho } from "./Psycho/Psycho"
 export { default as Carousel } from "./Carousel/Carousel"
 export { default as Samples } from "./Samples/Samples"

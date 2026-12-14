@@ -1,0 +1,1 @@
+export { default as MansionNose } from "./MansionNose/MansionNose"

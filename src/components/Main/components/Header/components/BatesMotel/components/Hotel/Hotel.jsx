@@ -99,7 +99,14 @@ const Hotel = () => {
                                         <div className="trim-column"></div>
                                     </div>
                                 </div>
+                                <div className="front-windows-section">
+                                    <div className="left-front-window side-front-window"></div>
+                                    <div className="left-front-window large-front-window"></div>
+                                    <div className="left-front-window side-front-window"></div>
+                                </div>
                                 {/* <div className="nose-house"></div> */}
+                                <div className="nose-small-roof"></div>
+                                <div className="nose-house"></div>
                             </div>
                         </div>
                     </div>

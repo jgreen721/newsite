@@ -19,7 +19,7 @@ const BatesMotel = () => {
         })
     }, []);
     return (
-        <div className="bates-motel-scene">
+        <div className="bates-motel-scene-container">
             <div className="mansion-layer">
                 <Hotel />
             </div>

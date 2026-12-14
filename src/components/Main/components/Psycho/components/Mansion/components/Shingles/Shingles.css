@@ -1,0 +1,16 @@
+.shingles {
+    position: absolute;
+    inset: 0;
+    width: 150%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.shingle {
+    width: 3vmin;
+    height: 1vmin;
+    box-shadow:
+        inset 0px 1px 1px rgba(255, 255, 255, .12),
+        inset 0px -2px 2px rgba(0, 0, 0, .35),
+        0px 2px 3px rgba(0, 0, 0, .4);
+}

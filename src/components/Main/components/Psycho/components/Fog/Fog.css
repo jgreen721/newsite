@@ -1,0 +1,32 @@
+.fog {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, gray, lightgray, transparent, gray,
+            lightgray,
+            transparent);
+    background-size: 300%;
+    z-index: 50;
+    filter: blur(50px);
+    opacity: 55%;
+    animation: scroll-fog 5s linear infinite, oscillate-fog 10s infinite;
+}
+
+@keyframes scroll-fog {
+    100% {
+        background-position: -150%
+    }
+}
+
+@keyframes oscillate-fog {
+    0% {
+        filter: blur(50px)
+    }
+
+    50% {
+        filter: blur(150px)
+    }
+
+    100% {
+        filter: blur(50px)
+    }
+}
